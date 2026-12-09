@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, AlertCircle, Loader2, Play, Award, Target, Zap, ShieldCheck } from "lucide-react";
 import { useSessions } from "@/lib/hooks";
-import { evaluateSession, getSessionEvaluations, EvaluationItem } from "@/lib/api";
+import { evaluateSession, getSessionEvaluations, EvaluationItem } from "@/library/api";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { HealthStatus } from "@/components/HealthStatus";
 

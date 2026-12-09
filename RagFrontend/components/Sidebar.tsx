@@ -27,7 +27,7 @@ import {
     getFreePromptCount,
     FREE_PROMPT_LIMIT,
     FREE_SESSION_LIMIT
-} from "@/lib/api";
+} from "@/library/api";
 import Link from "next/link";
 import { SettingsDialog } from "./SettingsDialog";
 import { AuthModal } from "./AuthModal";

@@ -25,7 +25,7 @@ import {
     getStoredModel, 
     setStoredModel,
     DEFAULT_GEMINI_MODEL 
-} from "@/lib/api";
+} from "@/library/api";
 
 interface SettingsDialogProps {
     isOpen: boolean;

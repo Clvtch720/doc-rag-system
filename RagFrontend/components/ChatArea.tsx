@@ -6,7 +6,7 @@ import Link from "next/link";
 import { User, Bot, Copy, Check, FileText, HelpCircle, Sparkles, Zap, BarChart2, ChevronDown, ChevronUp, PanelLeft, Plus, AlertTriangle, Clock, Hash, ExternalLink, Download, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
-import { Message, Source } from "@/lib/api";
+import { Message, Source } from "@/library/api";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ChatSkeleton } from "./ChatSkeleton";

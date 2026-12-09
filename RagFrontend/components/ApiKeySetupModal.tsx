@@ -21,7 +21,7 @@ import {
     setStoredModel,
     DEFAULT_GEMINI_MODEL,
     FREE_PROMPT_LIMIT
-} from "@/lib/api";
+} from "@/library/api";
 
 interface ApiKeySetupModalProps {
     isOpen: boolean;
