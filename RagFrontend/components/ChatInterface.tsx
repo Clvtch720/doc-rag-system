@@ -22,7 +22,7 @@ import {
     Message,
     API_BASE_URL
 } from "@/library/api";
-import { useSessions, useMessages } from "@/lib/hooks";
+import { useSessions, useMessages } from "@/library/hooks";
 import { mutate } from "swr";
 import { useAuth } from "@/components/AuthProvider";
 

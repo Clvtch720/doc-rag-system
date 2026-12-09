@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/library/utils";
 import { RefreshCw } from "lucide-react";
-import { useHealthCheck } from "@/lib/useHealthCheck";
+import { useHealthCheck } from "@/library/useHealthCheck";
 
 export function HealthStatus() {
     const { isOnline, isChecking, checkHealth } = useHealthCheck();

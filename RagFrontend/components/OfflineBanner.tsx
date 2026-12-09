@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import { useHealthCheck } from "@/lib/useHealthCheck";
+import { useHealthCheck } from "@/library/useHealthCheck";
 import { AlertTriangle, RefreshCw } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/library/utils";
 
 export function OfflineBanner() {
     const { isOnline, checkHealth, isChecking } = useHealthCheck();

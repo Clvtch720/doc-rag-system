@@ -17,7 +17,7 @@ import {
     X,
     Key
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/library/utils";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
     Session, 
@@ -32,7 +32,7 @@ import Link from "next/link";
 import { SettingsDialog } from "./SettingsDialog";
 import { AuthModal } from "./AuthModal";
 import { ApiKeySetupModal } from "./ApiKeySetupModal";
-import { supabase, signOutUser } from "@/lib/supabase";
+import { supabase, signOutUser } from "@/library/supabase";
 import { useAuth } from "@/components/AuthProvider";
 
 interface SidebarProps {
