@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { Modal } from "@/components/ui/Modal";
-import { supabase } from "@/lib/supabase";
+import { supabase } from "@/library/supabase";
 import { LogIn, UserPlus, AlertCircle, CheckCircle2, Loader2 } from "lucide-react";
 
 interface AuthModalProps {

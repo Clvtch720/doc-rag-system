@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState, useCallback } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { User, Bot, Copy, Check, FileText, HelpCircle, Sparkles, Zap, BarChart2, ChevronDown, ChevronUp, PanelLeft, Plus, AlertTriangle, Clock, Hash, ExternalLink, Download, Loader2 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn } from "@/library/utils";
 import { motion, AnimatePresence } from "framer-motion";
 import { Message, Source } from "@/library/api";
 import ReactMarkdown from "react-markdown";
