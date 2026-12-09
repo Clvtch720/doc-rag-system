@@ -1,7 +1,7 @@
 import React, { useState, useRef } from "react";
 import { Paperclip, ArrowUp, X, FileText, Clipboard, Loader2, ExternalLink } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { ingestText } from "@/lib/api";
+import { ingestText } from "@/library/api";
 
 export interface AttachedDoc {
     name: string;
